@@ -1,6 +1,4 @@
 
-
-
 ###########################################
 
 PROBLEM STATEMENT-A report by the Economic Times in May 2024 highlighted a concerning statistic: only 5% of Indians know how to invest their money effectively. Regions like Ladakh and Lakshadweep are particularly underserved, with no recorded investment literacy. This gap underscores the urgent need for accessible, personalized financial guidance across the country.Retail investors struggle with making informed investment decisions due to a lack of personalized advice, financial literacy, and access to advanced tools.
