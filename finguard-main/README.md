@@ -1,17 +1,5 @@
-###########################################
 
-Problem Statement ID – SIH1586
-• Problem Statement Title- STUDENT
-INNOVATION
-• Theme- SMART EDUCATION
-• PS Category- SOFTWARE
-• Team ID- TBD
-• Team Name- FINGUARD
 
-MADE BY:
-1. Prakhar Kumar
-2. Utkarsh Sharma
-5. Ansh Goel
 
 ###########################################
 
